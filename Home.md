@@ -19,3 +19,4 @@
 * Platform to connect communities and the police they interact with
 * Provide context for police interactions by easing and enriching the data aggregation and dissemination process. **Add more voices to complete the story**
 * Provides a citizen a chance to record and relay their interaction with police to a larger community. **Citizen interaction with police and community**
+* cops friendly freedom happiness citizenry apps smartphones better houstoninas alright
