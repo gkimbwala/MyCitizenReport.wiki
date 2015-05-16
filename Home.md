@@ -1,3 +1,6 @@
+## Articles
+* <http://www.chron.com/news/houston-texas/article/Some-doubt-city-s-efforts-to-rebuild-trust-in-HPD-1690326.php>
+
 ## Links
 * [Independent Police Oversight Board](http://www.houstontx.gov/boards/ipob.html)
 * [Complaint Affidavit (English pdf)](http://www.houstontx.gov/police/contact/images/swornaffidavit_eng.pdf)
