@@ -1,6 +1,7 @@
 ## Articles
 * <http://www.chron.com/news/houston-texas/article/Some-doubt-city-s-efforts-to-rebuild-trust-in-HPD-1690326.php>
 * <http://www.chron.com/news/houston-texas/article/Complaints-against-HPD-officers-often-stick-1688808.php>
+* <http://www.texasobserver.org/horror-every-day-police-brutality-houston-goes-unpunished/>
 
 ## Links
 * [Independent Police Oversight Board](http://www.houstontx.gov/boards/ipob.html)
