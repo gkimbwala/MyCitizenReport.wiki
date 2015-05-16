@@ -6,7 +6,7 @@
 * [Complaint Affidavit (English pdf)](http://www.houstontx.gov/police/contact/images/swornaffidavit_eng.pdf)
 * [Complaint Affidavit (Español pdf)](http://www.houstontx.gov/legal/oigcomplaintform-esp.pdf)
 * [IPOB What to Do When Stopped or Detained by Police](http://www.houstontx.gov/boards/ipob-whattodo.html)
-* [phonegap boook](http://it-ebooks.info/book/2035/)
+* [phonegap book](http://it-ebooks.info/book/2035/)
 
 ## Mission Statements
 * Record and connect citizen and police interactions. Emphasis on **context, social, conversations**
