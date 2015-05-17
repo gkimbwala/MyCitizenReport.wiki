@@ -10,6 +10,7 @@
 * [IPOB What to Do When Stopped or Detained by Police](http://www.houstontx.gov/boards/ipob-whattodo.html)
 * [phonegap book](http://it-ebooks.info/book/2035/)
 * [Commendation Form](http://www.houstontx.gov/police/pdfs/Commendation_from_Citizen_Form.pdf)
+* [map api tutorial] (https://developers.arcgis.com/javascript/jshelp/intro_firstmap_amd.html#step1)
 
 ## Mission Statements
 * Record and connect citizen and police interactions. Emphasis on **context, social, conversations**
